@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Operacional</title>
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
+
+  <header class="bg-white border-b border-slate-200 px-4 py-4 md:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <h1 class="text-xl font-bold text-slate-900">Panel de Control</h1>
+      <nav aria-label="Navegación principal" class="flex gap-4 text-sm font-medium text-slate-600">
+        <a href="#kpis" class="hover:text-blue-600">KPIs</a>
+        <a href="#drivers" class="hover:text-blue-600">Drivers</a>
+        <a href="#operaciones" class="hover:text-blue-600">Operaciones</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-4 py-6 md:px-8 space-y-8 flex-1">
+
+    <section id="kpis" aria-labelledby="titulo-kpis">
+      <h2 id="titulo-kpis" class="text-lg font-semibold text-slate-800 mb-4">Indicadores Clave (KPIs)</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <article class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+          <p class="text-sm font-medium text-slate-500">Ingresos Totales</p>
+          <p class="text-3xl font-bold text-slate-900 mt-2">$48,250</p>
+          <p class="text-xs font-medium text-emerald-600 mt-2">+12.5% vs mes anterior</p>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+          <p class="text-sm font-medium text-slate-500">Pedidos Completados</p>
+          <p class="text-3xl font-bold text-slate-900 mt-2">1,284</p>
+          <p class="text-xs font-medium text-emerald-600 mt-2">+8.2% vs mes anterior</p>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm sm:col-span-2 lg:col-span-1">
+          <p class="text-sm font-medium text-slate-500">Clientes Activos</p>
+          <p class="text-3xl font-bold text-slate-900 mt-2">342</p>
+          <p class="text-xs font-medium text-rose-600 mt-2">-1.4% vs mes anterior</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="drivers" aria-labelledby="titulo-drivers">
+      <h2 id="titulo-drivers" class="text-lg font-semibold text-slate-800 mb-4">Drivers de Rendimiento</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-medium text-slate-500">Tasa de Conversión</h3>
+            <p class="text-2xl font-bold text-slate-900 mt-1">4.6%</p>
+          </div>
+          <div class="w-full bg-slate-200 rounded-full h-2 mt-4">
+            <div class="bg-blue-600 h-2 rounded-full w-3/4"></div>
+          </div>
+        </article>
+
+        <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-medium text-slate-500">Ticket Promedio</h3>
+            <p class="text-2xl font-bold text-slate-900 mt-1">$37.50</p>
+          </div>
+          <div class="w-full bg-slate-200 rounded-full h-2 mt-4">
+            <div class="bg-indigo-600 h-2 rounded-full w-2/3"></div>
+          </div>
+        </article>
+
+        <article class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-medium text-slate-500">Tiempo de Entrega</h3>
+            <p class="text-2xl font-bold text-slate-900 mt-1">28 min</p>
+          </div>
+          <div class="w-full bg-slate-200 rounded-full h-2 mt-4">
+            <div class="bg-emerald-600 h-2 rounded-full w-4/5"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="operaciones" aria-labelledby="titulo-operaciones">
+      <h2 id="titulo-operaciones" class="text-lg font-semibold text-slate-800 mb-4">Detalles Operacionales</h2>
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-slate-200 bg-slate-50 text-xs font-semibold uppercase text-slate-500">
+              <th class="py-3 px-4">ID Pedido</th>
+              <th class="py-3 px-4">Cliente</th>
+              <th class="py-3 px-4">Estado</th>
+              <th class="py-3 px-4 text-right">Monto</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            <tr class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-medium text-slate-900">#ORD-1041</td>
+              <td class="py-3 px-4">María Gómez</td>
+              <td class="py-3 px-4">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800">Entregado</span>
+              </td>
+              <td class="py-3 px-4 text-right font-medium">$120.00</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-medium text-slate-900">#ORD-1042</td>
+              <td class="py-3 px-4">Carlos Ruiz</td>
+              <td class="py-3 px-4">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800">En camino</span>
+              </td>
+              <td class="py-3 px-4 text-right font-medium">$64.50</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-medium text-slate-900">#ORD-1043</td>
+              <td class="py-3 px-4">Ana Torres</td>
+              <td class="py-3 px-4">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-100 text-rose-800">Pendiente</span>
+              </td>
+              <td class="py-3 px-4 text-right font-medium">$89.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
